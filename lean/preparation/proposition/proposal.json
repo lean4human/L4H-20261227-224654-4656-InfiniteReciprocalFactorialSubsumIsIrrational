@@ -1,0 +1,87 @@
+{
+  "clauses": [
+    {
+      "excerpt": "for every infinite",
+      "id": "set",
+      "lean_fragment": "∀ A : Set ℕ, A.Infinite →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\sum_{n \\in A} \\frac{1}{n!}",
+      "id": "series",
+      "lean_fragment": "∑' n : A, (1 : ℝ) / (Nat.factorial n.val : ℝ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "is irrational",
+      "id": "value",
+      "lean_fragment": "Irrational (factorialSubsum419523 A)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-653d2beb0b178161133ba7d7513ba68b6d5a1d81",
+  "reading": {
+    "en": {
+      "contribution": "This rules out rational values for every infinite choice of indices. Algebraic irrational values remain a separate question.",
+      "credit": "Sam states this fact in the opening paragraph. David Eppstein cites Martin Griffiths for this family. Diego Marques gives a proof of Georg Cantor’s general criterion.",
+      "motivation": "Many familiar series admit infinite subseries with rational sums. The factorial denominators impose a stronger restriction.",
+      "statement": "For every infinite set $A\\subseteq\\mathbb N$, the real number $\\sum_{n\\in A}1/n!$ is irrational.",
+      "title": "Irrationality of every infinite subseries of reciprocal factorials"
+    },
+    "zh": {
+      "contribution": "这个结果排除了所有无限下标集产生有理数和的可能。代数无理数能否出现仍需另行判断。",
+      "credit": "Sam 在首段提到这一事实。David Eppstein 指出 Martin Griffiths 讨论过这类数。Diego Marques 给出了 Georg Cantor 一般判别法的证明。",
+      "motivation": "有些收敛级数的无限子级数可以有有理数和。阶乘分母对此有更强的限制。",
+      "statement": "对任意无限集 $A\\subseteq\\mathbb N$，实数 $\\sum_{n\\in A}1/n!$ 都是无理数。",
+      "title": "阶乘倒数的每个无限子级数的和都是无理数"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-224654-4656-InfiniteReciprocalFactorialSubsumIsIrrational",
+  "review_scope": {
+    "boundary_cases": "Finite sets are excluded. Membership of zero has no effect on irrationality or algebraicity because its term is one.",
+    "correspondence": {
+      "conclusion": "This rules out rational values for every infinite choice of indices. Algebraic irrational values remain a separate question.",
+      "correspondence": "The sum runs over the subtype of members of the set, each occurring exactly once. Absolute convergence ensures that the real infinite sum has its usual value. Universal quantification followed by an implication restricts the irrationality assertion to infinite sets.",
+      "definitions": "Natural numbers include zero. For $A\\subseteq\\mathbb N$ put $x_A=\\sum_{n\\in A}1/n!$. Every such real series converges absolutely by comparison with the series for $e$. Adding or deleting the index zero changes the sum by an integer.",
+      "hypotheses": "Infinite subsets of the natural numbers, with no restriction on gaps or density.",
+      "reviewer": "site-review-Ce_s5YV6dYCdCOCaDtXYHZWidhfUvkVyTKaU_BFZa14",
+      "scope": "Finite sets are excluded. Membership of zero has no effect on irrationality or algebraicity because its term is one.",
+      "source_statement": "For every infinite set $A\\subseteq\\mathbb N$, the real number $\\sum_{n\\in A}1/n!$ is irrational."
+    },
+    "dependencies": "Natural factorials, real infinite sums over subtypes, irrational real numbers and algebraicity over the rationals.",
+    "domains": "Infinite subsets of the natural numbers, with no restriction on gaps or density.",
+    "nonvacuity": "The full set of natural numbers is an admissible index set and gives the exponential series at one.",
+    "preparer": "site-publication-653d2beb0b178161133ba7d7513ba68b6d5a1d81",
+    "reviewer": "site-review-Ce_s5YV6dYCdCOCaDtXYHZWidhfUvkVyTKaU_BFZa14",
+    "source_sha256": "8121910f76d03a12b228af11134e82c40fb3da1876044b727ecc4186fed94098",
+    "target_digest": "950e471f8d06402e3d94010ffb7364cb62f5f4626f9960274b7b82d2801402b4"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Martin Griffiths"
+    ],
+    "locator": "MathOverflow question 419523, first revision, paragraph one, second sentence on irrationality",
+    "path": "README.md",
+    "prior_credit": "Sam states this fact in the opening paragraph. David Eppstein cites Martin Griffiths for this family. Diego Marques gives a proof of Georg Cantor’s general criterion.",
+    "revision": "653d2beb0b178161133ba7d7513ba68b6d5a1d81",
+    "sha256": "8121910f76d03a12b228af11134e82c40fb3da1876044b727ecc4186fed94098"
+  },
+  "source_digest": "8121910f76d03a12b228af11134e82c40fb3da1876044b727ecc4186fed94098",
+  "sources": {
+    "README.md": {
+      "sha256": "8121910f76d03a12b228af11134e82c40fb3da1876044b727ecc4186fed94098"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.NumberTheory.Real.Irrational\nimport Mathlib.RingTheory.Algebraic.Defs\nimport Mathlib.Topology.Algebra.InfiniteSum.Basic\nimport Mathlib.Topology.Instances.Real.Lemmas\nimport Mathlib.Data.Nat.Factorial.Basic\n\nnoncomputable def factorialSubsum419523 (A : Set ℕ) : ℝ :=\n  ∑' n : A, (1 : ℝ) / (Nat.factorial n.val : ℝ)\n\ndef wishpool_target_prop : Prop :=\n  ∀ A : Set ℕ, A.Infinite → Irrational (factorialSubsum419523 A)\n",
+    "state": "preparing",
+    "target_digest": "950e471f8d06402e3d94010ffb7364cb62f5f4626f9960274b7b82d2801402b4"
+  },
+  "target_id": "proposition"
+}

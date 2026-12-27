@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "950e471f8d06402e3d94010ffb7364cb62f5f4626f9960274b7b82d2801402b4",
-      "source": {
-        "revision": "653d2beb0b178161133ba7d7513ba68b6d5a1d81",
-        "path": "README.md",
-        "sha256": "8121910f76d03a12b228af11134e82c40fb3da1876044b727ecc4186fed94098",
-        "authors": [
-          "Martin Griffiths"
-        ],
-        "locator": "MathOverflow question 419523, first revision, paragraph one, second sentence on irrationality",
-        "prior_credit": "Sam states this fact in the opening paragraph. David Eppstein cites Martin Griffiths for this family. Diego Marques gives a proof of Georg Cantor’s general criterion."
-      },
       "reading": {
         "en": {
           "statement": "For every infinite set $A\\subseteq\\mathbb N$, the real number $\\sum_{n\\in A}1/n!$ is irrational.",
@@ -35,7 +23,43 @@
           "title": "阶乘倒数的每个无限子级数的和都是无理数",
           "value": "这个结果排除了所有无限下标集产生有理数和的可能。代数无理数能否出现仍需另行判断。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Finite sets are excluded. Membership of zero has no effect on irrationality or algebraicity because its term is one.",
+        "correspondence": {
+          "conclusion": "This rules out rational values for every infinite choice of indices. Algebraic irrational values remain a separate question.",
+          "correspondence": "The sum runs over the subtype of members of the set, each occurring exactly once. Absolute convergence ensures that the real infinite sum has its usual value. Universal quantification followed by an implication restricts the irrationality assertion to infinite sets.",
+          "definitions": "Natural numbers include zero. For $A\\subseteq\\mathbb N$ put $x_A=\\sum_{n\\in A}1/n!$. Every such real series converges absolutely by comparison with the series for $e$. Adding or deleting the index zero changes the sum by an integer.",
+          "hypotheses": "Infinite subsets of the natural numbers, with no restriction on gaps or density.",
+          "reviewer": "site-review-Ce_s5YV6dYCdCOCaDtXYHZWidhfUvkVyTKaU_BFZa14",
+          "scope": "Finite sets are excluded. Membership of zero has no effect on irrationality or algebraicity because its term is one.",
+          "source_statement": "For every infinite set $A\\subseteq\\mathbb N$, the real number $\\sum_{n\\in A}1/n!$ is irrational."
+        },
+        "dependencies": "Natural factorials, real infinite sums over subtypes, irrational real numbers and algebraicity over the rationals.",
+        "domains": "Infinite subsets of the natural numbers, with no restriction on gaps or density.",
+        "evidence": {
+          "audit_sha256": "8b4db5e5a20290599c92f14a6a2b70bbc99f90f8c5d02f5456c568b865f58134",
+          "owner_pull_request": 1,
+          "proposal_sha256": "eb77cd4840b345eaa21f8e38b991bbf9ec04b6febafca2a48deeda5c6792e759"
+        },
+        "nonvacuity": "The full set of natural numbers is an admissible index set and gives the exponential series at one.",
+        "preparer": "site-publication-653d2beb0b178161133ba7d7513ba68b6d5a1d81",
+        "reviewer": "site-review-Ce_s5YV6dYCdCOCaDtXYHZWidhfUvkVyTKaU_BFZa14",
+        "source_sha256": "8121910f76d03a12b228af11134e82c40fb3da1876044b727ecc4186fed94098",
+        "target_digest": "950e471f8d06402e3d94010ffb7364cb62f5f4626f9960274b7b82d2801402b4"
+      },
+      "source": {
+        "authors": [
+          "Martin Griffiths"
+        ],
+        "locator": "MathOverflow question 419523, first revision, paragraph one, second sentence on irrationality",
+        "path": "README.md",
+        "prior_credit": "Sam states this fact in the opening paragraph. David Eppstein cites Martin Griffiths for this family. Diego Marques gives a proof of Georg Cantor’s general criterion.",
+        "revision": "653d2beb0b178161133ba7d7513ba68b6d5a1d81",
+        "sha256": "8121910f76d03a12b228af11134e82c40fb3da1876044b727ecc4186fed94098"
+      },
+      "state": "ready",
+      "target_digest": "950e471f8d06402e3d94010ffb7364cb62f5f4626f9960274b7b82d2801402b4"
     }
   }
 }
