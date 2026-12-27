@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The zero and one factorial terms are integers. Adding or removing either term has no effect on rationality or algebraicity.",
+      "clause": "set",
+      "conclusion": "Every infinite subset is quantified universally.",
+      "definitions": "The sum takes the real reciprocal of the natural factorial at each selected natural index.",
+      "dependencies": "Cantor's theorem uses every prime dividing infinitely many consecutive bases and the membership digits being positive infinitely often and below the maximal digit eventually.",
+      "hypotheses": "Infinitude applies to the membership set and no growth condition restricts the selected indices.",
+      "nonvacuity": "The nonnegative subseries converges, bounded by the complete exponential series, and every infinite support has a strictly positive tail.",
+      "quantifiers": "Every infinite set of natural indices is included in the target.",
+      "scope_and_credit": "The post asserts irrationality and the cited article states the Cantor criterion used to verify it.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero and one factorial terms are integers. Adding or removing either term has no effect on rationality or algebraicity.",
+      "clause": "series",
+      "conclusion": "The real summation over the selected subtype gives exactly the reciprocal factorial subsum.",
+      "definitions": "The sum takes the real reciprocal of the natural factorial at each selected natural index.",
+      "dependencies": "Cantor's theorem uses every prime dividing infinitely many consecutive bases and the membership digits being positive infinitely often and below the maximal digit eventually.",
+      "hypotheses": "Infinitude applies to the membership set and no growth condition restricts the selected indices.",
+      "nonvacuity": "The nonnegative subseries converges, bounded by the complete exponential series, and every infinite support has a strictly positive tail.",
+      "quantifiers": "Every infinite set of natural indices is included in the target.",
+      "scope_and_credit": "The post asserts irrationality and the cited article states the Cantor criterion used to verify it.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero and one factorial terms are integers. Adding or removing either term has no effect on rationality or algebraicity.",
+      "clause": "value",
+      "conclusion": "Every such real subsum satisfies irrationality.",
+      "definitions": "The sum takes the real reciprocal of the natural factorial at each selected natural index.",
+      "dependencies": "Cantor's theorem uses every prime dividing infinitely many consecutive bases and the membership digits being positive infinitely often and below the maximal digit eventually.",
+      "hypotheses": "Infinitude applies to the membership set and no growth condition restricts the selected indices.",
+      "nonvacuity": "The nonnegative subseries converges, bounded by the complete exponential series, and every infinite support has a strictly positive tail.",
+      "quantifiers": "Every infinite set of natural indices is included in the target.",
+      "scope_and_credit": "The post asserts irrationality and the cited article states the Cantor criterion used to verify it.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "eb77cd4840b345eaa21f8e38b991bbf9ec04b6febafca2a48deeda5c6792e759",
+  "repository": "lean4human/L4H-20261227-224654-4656-InfiniteReciprocalFactorialSubsumIsIrrational",
+  "reviewer_operation": "site-review-Ce_s5YV6dYCdCOCaDtXYHZWidhfUvkVyTKaU_BFZa14",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen clause quantifies over all infinite supports and asserts irrationality for the convergent real reciprocal factorial subsum. I checked the digit convention and independently verified the factorial tail argument.",
+  "source_digest": "8121910f76d03a12b228af11134e82c40fb3da1876044b727ecc4186fed94098",
+  "target_id": "proposition"
+}
