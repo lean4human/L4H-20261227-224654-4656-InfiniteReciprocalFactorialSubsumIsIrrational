@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-224654-4656-InfiniteReciprocalFactorialSubsumIsIrrational",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "950e471f8d06402e3d94010ffb7364cb62f5f4626f9960274b7b82d2801402b4",
+      "source": {
+        "revision": "653d2beb0b178161133ba7d7513ba68b6d5a1d81",
+        "path": "README.md",
+        "sha256": "8121910f76d03a12b228af11134e82c40fb3da1876044b727ecc4186fed94098",
+        "authors": [
+          "Martin Griffiths"
+        ],
+        "locator": "MathOverflow question 419523, first revision, paragraph one, second sentence on irrationality",
+        "prior_credit": "Sam states this fact in the opening paragraph. David Eppstein cites Martin Griffiths for this family. Diego Marques gives a proof of Georg Cantor’s general criterion."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every infinite set $A\\subseteq\\mathbb N$, the real number $\\sum_{n\\in A}1/n!$ is irrational.",
+          "title": "Irrationality of every infinite subseries of reciprocal factorials",
+          "value": "This rules out rational values for every infinite choice of indices. Algebraic irrational values remain a separate question."
+        },
+        "zh": {
+          "statement": "对任意无限集 $A\\subseteq\\mathbb N$，实数 $\\sum_{n\\in A}1/n!$ 都是无理数。",
+          "title": "阶乘倒数的每个无限子级数的和都是无理数",
+          "value": "这个结果排除了所有无限下标集产生有理数和的可能。代数无理数能否出现仍需另行判断。"
+        }
+      }
+    }
+  }
 }
